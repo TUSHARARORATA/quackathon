@@ -9,7 +9,7 @@ Solo entry for the Quackathon by Produck, 29 Dec 2026 20:00 IST → 30 Dec 2026 
 
 | Item | What it says |
 |---|---|
-| Window | Kickoff 29 Dec 20:00 IST on Discord; submissions lock **30 Dec 20:00 IST** on the dot |
+| Window | Kickoff 29 Dec 20:00 IST on Google Meet (link in the 29 Dec acceptance email); submissions lock **30 Dec 20:00 IST** on the dot |
 | Build | Any software around the drawn theme, with Claude Code or Codex **plus the Produck plugin** |
 | Submit (on the Produck site) | Public GitHub repo · demo video ≤ 3 min · short write-up (what it does + how Produck was used) · deployed URL (optional) |
 | Judging | 1) Product quality (works, useful, built well, polished, fast) · 2) Verified build trace (plugin paired, theme drawn, `produck check` passing) · 3) Reuse lift (Produck replay vs cold run: pass rate, turns, time) |
